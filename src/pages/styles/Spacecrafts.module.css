@@ -1,0 +1,68 @@
+.spacecrafts {
+    margin: auto 5vw;
+    color: aliceblue;
+}
+
+.spacecrafts__buttons {
+    margin: 2vh 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.button {
+    border: none;
+    text-decoration: none;
+    padding: 10px;
+    color: aliceblue;
+    font-size: 1rem;
+    border: 1px solid #bc4123;
+    border-radius: 8px;
+    background-color: #bc4123;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #9e351c;
+    border-color: #9e351c;
+}
+
+.spacecraft__buttons {
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.spacecraft {
+    margin: 2vh 2vw;
+    border: 1px dotted aliceblue;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.spacecraft__infoCont {
+    text-align: center;
+}
+
+.spacecraft__info {
+    padding: 1vh 0;
+}
+
+.spacecraft__img {
+    margin: 1vh 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+}
+
+.spacecraft__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

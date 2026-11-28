@@ -1,0 +1,21 @@
+.button {
+    border: none;
+    text-decoration: none;
+    padding: 10px;
+    color: aliceblue;
+    font-size: 1rem;
+    border: 1px solid #bc4123;
+    border-radius: 8px;
+    background-color: #bc4123;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #9e351c;
+    border-color: #9e351c;
+}
+
+.button:disabled{
+    opacity: 0.5; 
+    cursor: not-allowed;
+}

@@ -1,0 +1,17 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 1vh auto;
+}
+
+.nav a{
+    text-decoration: none;
+    padding: 6px;
+    border-radius: 4px; 
+    color: aliceblue;
+}
+
+/* When someone visits this page, make the NavLink have this style so the user could tell where they currently at */
+.nav a:global(.active) {
+    background: #bc4123;
+}

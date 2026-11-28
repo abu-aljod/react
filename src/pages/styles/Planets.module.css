@@ -1,0 +1,61 @@
+.planets {
+    margin: 4vh 5vw;
+    color: aliceblue;
+}
+
+.planet {
+    margin: 2vh 2vw;
+    border: 1px dotted aliceblue;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.planet__img {
+    margin: 1vh 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    height: 180px;
+    border-radius: 8px;
+}
+
+.planet__info {
+    padding: 1vh 0;
+}
+
+.planet__spacecrafts {
+  margin: 1.5vh 2vw;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 260px;
+}
+
+.planet__spacecraft {
+  padding: 10px 14px;
+  border: 1px solid rgba(240, 248, 255, 0.35);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.planet__spacecraft select {
+  padding: 6px 10px;
+  border: 1px solid #bc4123;
+  border-radius: 6px;
+  background-color: #1e293b;
+  color: aliceblue;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.planet__spacecraft select:hover,
+.planet__spacecraft select:focus {
+  border-color: aliceblue;
+  outline: none;
+}

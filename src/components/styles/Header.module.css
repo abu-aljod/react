@@ -1,0 +1,27 @@
+.header {
+    border-bottom: 1px solid aliceblue;
+}
+
+.header__h1 {
+    font-size: 4rem;
+    text-align: center;
+    color: aliceblue;
+    margin: 5vh auto;
+    font-family: cursive;
+}
+
+.header__buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 2rem auto;
+}
+
+/* apply those styles when the button is disabled */
+.header__buttons button:disabled {
+  background-color: #334155;
+  color: #94a3b8;
+  border-color: #475569;
+  opacity: 0.5;
+  cursor: not-allowed;
+}

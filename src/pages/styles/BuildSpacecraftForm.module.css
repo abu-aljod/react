@@ -1,0 +1,39 @@
+.form {
+    padding: 2vh 1vw;
+    margin: 2vh auto;
+    border-bottom: 1px solid aliceblue;
+    color: aliceblue;
+}
+
+/* Typed text color inside the inputs */
+.form :global(.MuiInputBase-input) {
+  color: aliceblue;
+}
+
+/* Label color when not typing */
+.form :global(.MuiInputLabel-root) {
+  color: #94a3b8;
+}
+
+/* Border color when not typing */
+.form :global(.MuiOutlinedInput-notchedOutline) {
+  border-color: aliceblue;
+}
+
+/* Border color on hover */
+.form :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+  border-color: #94a3b8;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.buttons {
+    margin: 1rem;
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+}
